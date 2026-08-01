@@ -5,7 +5,7 @@ from django.db import models
 STATUS_CHOICES = [
     
       ('published',  'Published'),  
-      ('schedule' , 'Scheduled'),
+      ('schedule' , 'Schedule'),
       ('draft' , 'Draft'),    
 ]
 
